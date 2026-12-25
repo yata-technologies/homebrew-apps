@@ -1,8 +1,8 @@
 class AiUsageBar < Formula
   desc "Menu bar meter for Claude and OpenAI (Codex) plan usage limits"
   homepage "https://github.com/yata-technologies/ai-usage-bar"
-  url "https://github.com/yata-technologies/ai-usage-bar/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "bc81b887728cd3be170e68d2fe27d08ccdd537d3048df3477b0ebebcc397301e"
+  url "https://github.com/yata-technologies/ai-usage-bar/archive/refs/tags/v0.4.1.tar.gz"
+  sha256 "ee0b3bc35d0093e187174bf519e395510c3b3ecacba36db59c7e1186b2b961e4"
   license "MIT"
   head "https://github.com/yata-technologies/ai-usage-bar.git", branch: "main"
 
