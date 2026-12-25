@@ -1,8 +1,8 @@
 class AiUsageBar < Formula
   desc "Menu bar meter for Claude and OpenAI (Codex) plan usage limits"
   homepage "https://github.com/yata-technologies/ai-usage-bar"
-  url "https://github.com/yata-technologies/ai-usage-bar/archive/refs/tags/v0.4.1.tar.gz"
-  sha256 "ee0b3bc35d0093e187174bf519e395510c3b3ecacba36db59c7e1186b2b961e4"
+  url "https://github.com/yata-technologies/ai-usage-bar/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "b4a7325251c996b7552e26809afd76856f77b705761312a89fee254a65c1cfed"
   license "MIT"
   head "https://github.com/yata-technologies/ai-usage-bar.git", branch: "main"
 
@@ -27,7 +27,8 @@ class AiUsageBar < Formula
         brew services start ai-usage-bar
       To check what it reads:
         ai-usage-bar --print
-      Requires Claude Code and/or Codex CLI to be signed in on this Mac.
+      Claude usage requires a status line configured with ai-usage-bar --record-claude-usage.
+      Codex usage is read from local session logs.
     EOS
   end
 
